@@ -203,3 +203,4 @@
 "Markdown file" = "मार्कडाउन फ़ाइल";
 "TextBundle file" = "टेक्स्टबंडल फ़ाइल";
 "Images saved to TextBundle" = "टेक्स्टबंडल में सहेजी गई छवियाँ";
+"Reload from disk? Unsaved changes will be discarded." = "डिस्क से पुनः लोड करें? बिना सहेजे गए परिवर्तन खो जाएँगे।";

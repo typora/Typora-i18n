@@ -179,9 +179,9 @@ percent_command() {
     # Check lang name
     check_lang "${1-""}"
 
-    # make keys-* dir
-    make_keyslist "$1"
-    make_keyslist "Base"
+    # missing_command reuses these lists when comparing keys.
+    make_sorted_keyslist "$1"
+    make_sorted_keyslist "Base"
 
     _base_lines=$(cat ./keys-Base/*.strings | wc -l)                # Base line number
     _missing_lines=$(missing_command "$1" | grep -c "    " || true) # Count keys which has not been translated yet

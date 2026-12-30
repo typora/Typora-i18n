@@ -599,3 +599,5 @@
 /* Editor Toolbar */
 "Toolbar" = "टूलबार";
 "Show editor toolbar" = "संपादक टूलबार दिखाएँ";
+"Enter Without Saving" = "बिना सहेजे आगे बढ़ें";
+"You have unsaved changes. Do you want to save them before entering Read-Only Mode ?" = "आपके कुछ परिवर्तन अभी सहेजे नहीं गए हैं। क्या आप केवल पढ़ने का मोड चालू करने से पहले उन्हें सहेजना चाहते हैं?";
